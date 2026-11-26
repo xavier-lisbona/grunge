@@ -12,7 +12,7 @@ Tasks are grouped by the current specification. Completed items describe behavio
 - [x] **APP-04** Search for, select, and inspect cities, bands, and people.
 - [x] **APP-05** Support wheel/button zoom and left-button drag panning without breaking click selection.
 - [x] **APP-06** Distinguish active and former member nodes visually.
-- [x] **APP-07** Load sourced record labels and dated many-to-many band-label links; keep the amber label layer hidden by default and toggle it from the menu.
+- [x] **APP-07** Load album, band, and record-label data; derive label links from album rows and keep the amber label layer hidden by default.
 - [x] **DATA-01** Include the documented catalog of bands, cities, people, and memberships, with new band sources pointing to Wikipedia.
 
 ## Follow-up work

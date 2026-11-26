@@ -33,5 +33,160 @@
     "id": "vagrant-records",
     "name": "Vagrant Records",
     "source": "https://en.wikipedia.org/wiki/Vagrant_Records"
+  },
+  {
+    "id": "epic-records",
+    "name": "Epic Records",
+    "source": "https://en.wikipedia.org/wiki/Epic_Records"
+  },
+  {
+    "id": "republic-records",
+    "name": "Republic Records",
+    "source": "https://en.wikipedia.org/wiki/Republic_Records"
+  },
+  {
+    "id": "j-records",
+    "name": "J Records",
+    "source": "https://en.wikipedia.org/wiki/J_Records"
+  },
+  {
+    "id": "monkeywrench-records",
+    "name": "Monkeywrench Records",
+    "source": "https://en.wikipedia.org/wiki/Pearl_Jam_discography"
+  },
+  {
+    "id": "columbia-records",
+    "name": "Columbia Records",
+    "source": "https://en.wikipedia.org/wiki/Columbia_Records"
+  },
+  {
+    "id": "stardog-mercury",
+    "name": "Stardog/Mercury Records",
+    "source": "https://en.wikipedia.org/wiki/Apple_(Mother_Love_Bone_album)"
+  },
+  {
+    "id": "homestead-records",
+    "name": "Homestead Records",
+    "source": "https://en.wikipedia.org/wiki/Homestead_Records"
+  },
+  {
+    "id": "elektra-records",
+    "name": "Elektra Records",
+    "source": "https://en.wikipedia.org/wiki/Elektra_Records"
+  },
+  {
+    "id": "velvetone-records",
+    "name": "Velvetone Records",
+    "source": "https://en.wikipedia.org/wiki/Screaming_Trees_discography"
+  },
+  {
+    "id": "giant-records",
+    "name": "Giant Records",
+    "source": "https://en.wikipedia.org/wiki/Tad_(band)"
+  },
+  {
+    "id": "east-west-records",
+    "name": "East West Records",
+    "source": "https://en.wikipedia.org/wiki/EastWest_Records"
+  },
+  {
+    "id": "hollywood-records",
+    "name": "Hollywood Records",
+    "source": "https://en.wikipedia.org/wiki/Hollywood_Records"
+  },
+  {
+    "id": "merge-records",
+    "name": "Merge Records",
+    "source": "https://en.wikipedia.org/wiki/Merge_Records"
+  },
+  {
+    "id": "time-bomb-recordings",
+    "name": "Time Bomb Recordings",
+    "source": "https://en.wikipedia.org/wiki/Sunny_Day_Real_Estate_discography"
+  },
+  {
+    "id": "rca-records",
+    "name": "RCA Records",
+    "source": "https://en.wikipedia.org/wiki/RCA_Records"
+  },
+  {
+    "id": "redline-records",
+    "name": "Redline Records",
+    "source": "https://en.wikipedia.org/wiki/Brad_(band)"
+  },
+  {
+    "id": "loosegroove-records",
+    "name": "Loosegroove Records",
+    "source": "https://en.wikipedia.org/wiki/Brad_(band)"
+  },
+  {
+    "id": "rykodisc",
+    "name": "Rykodisc",
+    "source": "https://en.wikipedia.org/wiki/Rykodisc"
+  },
+  {
+    "id": "caroline-records",
+    "name": "Caroline Records",
+    "source": "https://en.wikipedia.org/wiki/Caroline_Records"
+  },
+  {
+    "id": "sumerian-records",
+    "name": "Sumerian Records",
+    "source": "https://en.wikipedia.org/wiki/Sumerian_Records"
+  },
+  {
+    "id": "zoo-entertainment",
+    "name": "Zoo Entertainment",
+    "source": "https://en.wikipedia.org/wiki/Tool_discography"
+  },
+  {
+    "id": "volcano-entertainment",
+    "name": "Volcano Entertainment",
+    "source": "https://en.wikipedia.org/wiki/Volcano_Entertainment"
+  },
+  {
+    "id": "puscifer-entertainment",
+    "name": "Puscifer Entertainment",
+    "source": "https://en.wikipedia.org/wiki/Puscifer"
+  },
+  {
+    "id": "atlantic-records",
+    "name": "Atlantic Records",
+    "source": "https://en.wikipedia.org/wiki/Atlantic_Records"
+  },
+  {
+    "id": "rhino-records",
+    "name": "Rhino Records",
+    "source": "https://en.wikipedia.org/wiki/Rhino_Entertainment"
+  },
+  {
+    "id": "firm-music",
+    "name": "The Firm",
+    "source": "https://en.wikipedia.org/wiki/Army_of_Anyone_(album)"
+  },
+  {
+    "id": "wind-up-records",
+    "name": "Wind-up Records",
+    "source": "https://en.wikipedia.org/wiki/Filter_(band)"
+  },
+  {
+    "id": "off-records",
+    "name": "Off Records",
+    "source": "https://www.allmusic.com/artist/goldcard-mn0001380405"
+  },
+  {
+    "id": "virgin-records",
+    "name": "Virgin Records",
+    "source": "https://en.wikipedia.org/wiki/Virgin_Records"
+  },
+  {
+    "id": "capitol-records",
+    "name": "Capitol Records",
+    "source": "https://en.wikipedia.org/wiki/Capitol_Records"
+  },
+  {
+    "id": "bmg",
+    "name": "BMG",
+    "source": "https://en.wikipedia.org/wiki/BMG_Rights_Management"
   }
 ]

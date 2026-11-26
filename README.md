@@ -11,13 +11,13 @@ Static GitHub Pages example.
 - `data/cities.json` — cities
 - `data/memberships.json` — person-to-band relationships
 - `data/record-labels.json` — record labels
-- `data/label-relations.json` — sourced, time-bounded band-to-label relationships
+- `data/albums.json` — album-to-band and album-to-label relationships, with years, sources, and optional producer credits
 
 The example uses only HTML, CSS, and JavaScript; it needs no backend.
 
 ## Data criteria
 
-`current` indicates that a person remains in the lineup, while `former` indicates they left it. The interface displays former members in gray italics. Members and dates were checked against each band's Wikipedia entry. Record-label relationships use dated entries and a separate optional graph layer.
+`current` indicates that a person remains in the lineup, while `former` indicates they left it. The interface displays former members in gray italics. Member and album information uses the cited Wikipedia articles, except Goldcard, which uses the AllMusic source requested for that band. Record-label links are derived from album records in the optional graph layer.
 
 ## Project specifications
 

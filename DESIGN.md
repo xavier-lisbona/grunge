@@ -10,7 +10,7 @@ The app is a static client-side site. `index.html` loads one stylesheet, one Jav
 ```text
 index.html
   ├── css/style.css
-  ├── js/app.js ── fetches ── data/{people,bands,cities,memberships,record-labels,label-relations}.json
+  ├── js/app.js ── fetches ── data/{people,bands,cities,memberships,record-labels,albums}.json
   └── SVG graph + sidebar controls
 ```
 
@@ -58,22 +58,22 @@ Each record joins one person to one band. `status` is `current` or `former`; `ro
 
 A reusable record-label node. `source` links to its Wikipedia article.
 
-### Label relationship (`data/label-relations.json`)
+### Album (`data/albums.json`)
 
 ```json
-{"label":"sub-pop","band":"nirvana","from":1988,"to":1991,"source":"https://en.wikipedia.org/wiki/Nirvana_(band)"}
+{"id":"nirvana-bleach","title":"Bleach","year":1989,"band":"nirvana","label":"sub-pop","producers":[],"source":"https://en.wikipedia.org/wiki/Bleach_(Nirvana_album)"}
 ```
 
-Each row describes a sourced, time-bounded band-label relationship. Multiple rows represent a band's different labels or a label's different bands; separate periods use separate rows.
+Each row links one release to one band and one label. Album records are the source of truth for label history; the graph derives one band-to-label edge per distinct pair while band and label details list matching releases. Optional `producers` data keeps the schema ready for future producer relationships.
 
 ### Integrity rules
 
 - IDs are unique within each entity file.
 - Every band's `city` resolves to a city ID.
 - Every membership's `person` and `band` resolve to existing IDs.
-- Every label relationship's `label` and `band` resolve to existing IDs.
+- Every album's `band` and `label` resolve to existing IDs.
 - A person-band pair appears at most once; represent timeline nuance in that record rather than duplicating the edge.
-- A band-label pair may appear more than once when separate periods need to be represented.
+- Different albums represent changes of label through a band's career.
 - Dates use four-digit years; `null` represents an ongoing relationship.
 
 ## 3. View construction
@@ -84,9 +84,9 @@ Each row describes a sourced, time-bounded band-label relationship. Multiple row
 - City selected: show that city and its bands.
 - Band selected: show the band's city, band node, and members.
 - Person selected: show the person's bands, those bands' cities, and the person.
-- Label selected: show the label and its related bands, with dated label edges.
+- Label selected: show the label and all bands represented by its album records.
 
-For the connected full overview, `overview()` counts memberships by person. A band is considered connected when one of its members has a membership in at least one other band. The connected set is built from the shared-person links. With **Show all bands** enabled, every band and its member relationships are included. The summary view includes all bands and omits people.
+For the connected full overview, `overview()` counts memberships by person. A band is considered connected when one of its members has a membership in at least one other band. The connected set is built from the shared-person links. With **Show all bands** enabled, every band and its member relationships are included. The summary view includes all bands and omits people. When the label-layer toggle is enabled, labels represented by album records for bands in the current graph context are included. Selecting a label uses its full album catalog, independent of overview filtering.
 
 ## 4. Layout and SVG rendering
 

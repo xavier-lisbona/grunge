@@ -26,7 +26,7 @@ Grunge Network is a static, browser-based explorer for relationships among bands
 
 ### FR-01: Load the catalog
 
-On startup, fetch `people.json`, `bands.json`, `cities.json`, `memberships.json`, `record-labels.json`, and `label-relations.json` from `data/`. Render after all six files load. If a fetch or parse fails, show a readable error in the detail panel.
+On startup, fetch `people.json`, `bands.json`, `cities.json`, and `memberships.json` from `data/`, plus the optional `record-labels.json` and `albums.json` datasets. Render the main graph when the core files load; if optional label data is unavailable, leave the graph usable and disable the label toggle.
 
 ### FR-02: Default network view
 
@@ -65,11 +65,11 @@ Search matches city, band, person, and record-label names. Selecting a result fo
 
 ### FR-09: Record-label layer
 
-- Record labels and dated band-label relationships are stored in separate JSON files.
-- A band can relate to multiple labels over time, and a label can relate to multiple bands over time.
+- Record labels and album records are stored in separate JSON files. Each album references one band and one label, with a year and source URL; optional producer names can be added to the album record.
+- A band can have albums with different labels over time, and one label can be connected to many bands through their albums.
 - The label layer is hidden on initial load. A menu control toggles the layer without removing the base city, band, and person graph.
-- Record-label links use a distinct amber color and dashed stroke. Selecting a label shows its associated bands and relationship years; selecting a band shows label history while the layer is enabled.
-- Label relationships include a source URL for the supporting Wikipedia article.
+- Record-label links use a distinct amber color and dashed stroke. Selecting a label shows all bands connected through album records, with album titles and years; selecting a band shows its label history while the layer is enabled.
+- Album records include a source URL for the supporting Wikipedia article. Goldcard retains the AllMusic source explicitly requested for that band.
 
 ### FR-10: Member status
 
@@ -101,7 +101,7 @@ The sidebar and graph adapt to narrower screens. The graph has an accessible lab
 - Summary and full views remain switchable.
 - Search and node selection continue to work for all catalog entries, including hidden overview entries and record labels.
 - Wheel zoom and left-button drag pan both work, and an ordinary click still selects a node.
-- All IDs referenced by bands, memberships, and label relationships resolve to an existing city, band, person, or record label.
+- All IDs referenced by bands, memberships, and albums resolve to existing cities, bands, people, or record labels.
 - Record-label links are hidden by default and become visible through the menu toggle in a distinct color.
 - User-facing text remains in English.
 
