@@ -1,16 +1,16 @@
 # Technical Design: Grunge Network
 
 **Status:** Describes the current implementation  
-**Last updated:** 2026-10-28
+**Last updated:** 2026-11-26
 
 ## 1. System shape
 
-The app is a static client-side site. `index.html` loads one stylesheet, one JavaScript file, and four JSON datasets. The browser fetches the data, derives a graph for the current view, lays out the nodes, and renders the result as SVG. GitHub Pages can serve the project without a backend or compilation step.
+The app is a static client-side site. `index.html` loads one stylesheet, one JavaScript file, and six JSON datasets. The browser fetches the data, derives a graph for the current view, lays out the nodes, and renders the result as SVG. GitHub Pages can serve the project without a backend or compilation step.
 
 ```text
 index.html
   ├── css/style.css
-  ├── js/app.js ── fetches ── data/{people,bands,cities,memberships}.json
+  ├── js/app.js ── fetches ── data/{people,bands,cities,memberships,record-labels,label-relations}.json
   └── SVG graph + sidebar controls
 ```
 
@@ -50,12 +50,30 @@ A person is a reusable node shared across all band relationships.
 
 Each record joins one person to one band. `status` is `current` or `former`; `role` is presentation text. The same person can have memberships in multiple bands, which is how the overview derives band-to-band connections.
 
+### Record label (`data/record-labels.json`)
+
+```json
+{"id":"sub-pop","name":"Sub Pop","source":"https://en.wikipedia.org/wiki/Sub_Pop"}
+```
+
+A reusable record-label node. `source` links to its Wikipedia article.
+
+### Label relationship (`data/label-relations.json`)
+
+```json
+{"label":"sub-pop","band":"nirvana","from":1988,"to":1991,"source":"https://en.wikipedia.org/wiki/Nirvana_(band)"}
+```
+
+Each row describes a sourced, time-bounded band-label relationship. Multiple rows represent a band's different labels or a label's different bands; separate periods use separate rows.
+
 ### Integrity rules
 
 - IDs are unique within each entity file.
 - Every band's `city` resolves to a city ID.
 - Every membership's `person` and `band` resolve to existing IDs.
+- Every label relationship's `label` and `band` resolve to existing IDs.
 - A person-band pair appears at most once; represent timeline nuance in that record rather than duplicating the edge.
+- A band-label pair may appear more than once when separate periods need to be represented.
 - Dates use four-digit years; `null` represents an ongoing relationship.
 
 ## 3. View construction
@@ -66,6 +84,7 @@ Each record joins one person to one band. `status` is `current` or `former`; `ro
 - City selected: show that city and its bands.
 - Band selected: show the band's city, band node, and members.
 - Person selected: show the person's bands, those bands' cities, and the person.
+- Label selected: show the label and its related bands, with dated label edges.
 
 For the connected full overview, `overview()` counts memberships by person. A band is considered connected when one of its members has a membership in at least one other band. The connected set is built from the shared-person links. With **Show all bands** enabled, every band and its member relationships are included. The summary view includes all bands and omits people.
 
@@ -75,11 +94,11 @@ For the connected full overview, `overview()` counts memberships by person. A ba
 
 `render()` derives the current context, builds SVG edge and node groups, applies styling classes for node type and membership status, applies the current `viewBox`, and refreshes search results. SVG labels are created as text nodes rather than HTML strings.
 
-Node radii and visual classes are determined by type and selection state. Cities are purple, bands teal, people muted gray, active members highlighted, and former members subdued.
+Node radii and visual classes are determined by type and selection state. Cities are purple, bands teal, people muted gray, active members highlighted, and former members subdued. Record labels use gold nodes and amber dashed links.
 
 ## 5. Interaction state
 
-State lives in `js/app.js`: loaded datasets, selected node, current view mode, all-bands toggle, zoom, graph viewport center, and pointer-pan state. State is in memory only and resets on page reload.
+State lives in `js/app.js`: loaded datasets, selected node, current view mode, all-bands and record-label toggles, zoom, graph viewport center, and pointer-pan state. State is in memory only and resets on page reload.
 
 - The wheel handler zooms at the pointer.
 - Toolbar buttons change zoom or reset it to fit.

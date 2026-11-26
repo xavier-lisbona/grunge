@@ -1,0 +1,37 @@
+[
+  {
+    "id": "sub-pop",
+    "name": "Sub Pop",
+    "source": "https://en.wikipedia.org/wiki/Sub_Pop"
+  },
+  {
+    "id": "sst-records",
+    "name": "SST Records",
+    "source": "https://en.wikipedia.org/wiki/SST_Records"
+  },
+  {
+    "id": "a-and-m-records",
+    "name": "A&M Records",
+    "source": "https://en.wikipedia.org/wiki/A%26M_Records"
+  },
+  {
+    "id": "dgc-records",
+    "name": "DGC Records",
+    "source": "https://en.wikipedia.org/wiki/DGC_Records"
+  },
+  {
+    "id": "reprise-records",
+    "name": "Reprise Records",
+    "source": "https://en.wikipedia.org/wiki/Reprise_Records"
+  },
+  {
+    "id": "work-group",
+    "name": "The WORK Group",
+    "source": "https://en.wikipedia.org/wiki/Work_Group"
+  },
+  {
+    "id": "vagrant-records",
+    "name": "Vagrant Records",
+    "source": "https://en.wikipedia.org/wiki/Vagrant_Records"
+  }
+]

@@ -1,7 +1,7 @@
 # Product Specification: Grunge Network
 
 **Status:** Current implementation documented  
-**Last updated:** 2026-10-28
+**Last updated:** 2026-11-26
 
 ## 1. Purpose
 
@@ -26,7 +26,7 @@ Grunge Network is a static, browser-based explorer for relationships among bands
 
 ### FR-01: Load the catalog
 
-On startup, fetch `people.json`, `bands.json`, `cities.json`, and `memberships.json` from `data/`. Render after all four files load. If a fetch or parse fails, show a readable error in the detail panel.
+On startup, fetch `people.json`, `bands.json`, `cities.json`, `memberships.json`, `record-labels.json`, and `label-relations.json` from `data/`. Render after all six files load. If a fetch or parse fails, show a readable error in the detail panel.
 
 ### FR-02: Default network view
 
@@ -54,7 +54,7 @@ The user can switch to a summary view that shows cities and all bands without pe
 
 ### FR-07: Search
 
-Search matches city, band, and person names. Selecting a result focuses that item even if the item is not in the current overview filter.
+Search matches city, band, person, and record-label names. Selecting a result focuses that item even if the item is not in the current overview filter.
 
 ### FR-08: Zoom and pan
 
@@ -63,11 +63,19 @@ Search matches city, band, and person names. Selecting a result focuses that ite
 - Holding the left mouse button and dragging pans the graph.
 - A click selects a node; movement past the drag threshold pans and must not select the node beneath the pointer.
 
-### FR-09: Member status
+### FR-09: Record-label layer
+
+- Record labels and dated band-label relationships are stored in separate JSON files.
+- A band can relate to multiple labels over time, and a label can relate to multiple bands over time.
+- The label layer is hidden on initial load. A menu control toggles the layer without removing the base city, band, and person graph.
+- Record-label links use a distinct amber color and dashed stroke. Selecting a label shows its associated bands and relationship years; selecting a band shows label history while the layer is enabled.
+- Label relationships include a source URL for the supporting Wikipedia article.
+
+### FR-10: Member status
 
 Memberships marked `current` are visually emphasized. Memberships marked `former` are gray and italicized. A person's status is specific to that band relationship.
 
-### FR-10: Responsive and accessible interface
+### FR-11: Responsive and accessible interface
 
 The sidebar and graph adapt to narrower screens. The graph has an accessible label, nodes expose names and button semantics, and keyboard activation is supported.
 
@@ -91,9 +99,10 @@ The sidebar and graph adapt to narrower screens. The graph has an accessible lab
 - A fresh load starts in the full network view.
 - Bands without shared-member links are absent from the default full overview; **Show all bands** reveals them, and the control can hide them again.
 - Summary and full views remain switchable.
-- Search and node selection continue to work for all catalog entries, including hidden overview entries.
+- Search and node selection continue to work for all catalog entries, including hidden overview entries and record labels.
 - Wheel zoom and left-button drag pan both work, and an ordinary click still selects a node.
-- All IDs referenced by bands and memberships resolve to an existing city, band, or person.
+- All IDs referenced by bands, memberships, and label relationships resolve to an existing city, band, person, or record label.
+- Record-label links are hidden by default and become visible through the menu toggle in a distinct color.
 - User-facing text remains in English.
 
 ## 8. Known product question

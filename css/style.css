@@ -2,3 +2,5 @@
 #graph{cursor:grab;user-select:none}#graph.panning{cursor:grabbing}
 
 .toggle-bands{width:100%;margin-top:11px;background:#17232b;border:1px solid #30404b;color:#dce5e9;padding:10px;border-radius:8px}.toggle-bands:hover{border-color:var(--accent);color:#fff}
+
+.label-node circle{fill:#765515;stroke:#f0bd5b;stroke-width:2}.label-node .node-label{fill:#ffe4ad;font-size:11px}.label-edge{stroke:#efb64e;stroke-width:2.6;stroke-dasharray:8 5;opacity:.95}.label-edge.highlighted{stroke:#ffe2a2;stroke-width:3.5;opacity:1}.toggle-record-labels{width:100%;margin-top:11px;background:#322b1d;border:1px solid #80632a;color:#f5d48d;padding:10px;border-radius:8px}.toggle-record-labels:hover{border-color:#efb64e;color:#fff}
