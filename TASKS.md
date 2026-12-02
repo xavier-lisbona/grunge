@@ -7,10 +7,10 @@ Tasks are grouped by the current specification. Completed items describe behavio
 - [x] **SPEC-01** Document product goals, users, requirements, acceptance criteria, and source policy in `SPEC.md`.
 - [x] **DESIGN-01** Document the static architecture, JSON entities, graph projection, layout, and interaction model in `DESIGN.md`.
 - [x] **APP-01** Load city, band, person, and membership datasets in the browser.
-- [x] **APP-02** Start in the full-network view and allow switching to the summary view.
+- [x] **APP-02** Start in the connected full-network view; the former summary view has been removed in favor of a force-directed canvas graph.
 - [x] **APP-03** Filter the default full overview to bands connected through shared members; allow revealing all bands.
 - [x] **APP-04** Search for, select, and inspect cities, bands, and people.
-- [x] **APP-05** Support wheel/button zoom and left-button drag panning without breaking click selection.
+- [x] **APP-05** Support wheel/button zoom, background panning, node dragging, and click selection with Force Graph.
 - [x] **APP-06** Distinguish active and former member nodes visually.
 - [x] **APP-07** Load album, band, and record-label data; derive label links from album rows and keep the amber label layer hidden by default.
 - [x] **DATA-01** Include the documented catalog of bands, cities, people, and memberships, with new band sources pointing to Wikipedia.

@@ -14,7 +14,7 @@ Static GitHub Pages example.
 - `data/record-labels.json` — record labels
 - `data/albums.json` — album-to-band and album-to-label relationships, with years, sources, and optional producer credits
 
-The example uses only HTML, CSS, and JavaScript; it needs no backend.
+The example uses HTML, CSS, and JavaScript; it needs no backend. Force Graph 1.52.1 is loaded from jsDelivr. The graph uses a force-directed canvas layout with wheel zoom, background panning, draggable nodes, and clickable node selection.
 
 ## Data criteria
 

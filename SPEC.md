@@ -20,7 +20,7 @@ Grunge Network is a static, browser-based explorer for relationships among bands
 2. A visitor selects a city, band, or person to see its immediate relationships.
 3. A visitor searches for a name and selects a result, including an item hidden from the default overview.
 4. A visitor zooms and pans to inspect a dense part of the graph.
-5. A visitor switches between the full network and the summary view, or reveals bands excluded from the connected overview.
+5. A visitor reveals bands excluded from the connected overview or turns on the record-label layer.
 
 ## 4. Functional requirements
 
@@ -40,11 +40,7 @@ In the default full overview, include a band when at least one of its members al
 
 The full overview provides a **Show all bands** control. It reveals bands without shared-member links and their associated member nodes. The control changes to **Hide unconnected bands** while that option is enabled. The control is shown in the full overview, not while a node is selected.
 
-### FR-05: Summary view
-
-The user can switch to a summary view that shows cities and all bands without person nodes. The user can return to the full network at any time.
-
-### FR-06: Select and explore nodes
+### FR-05: Select and explore nodes
 
 - Selecting a **city** shows its bands and city-to-band connections.
 - Selecting a **band** shows its city, members, roles, and membership status.
@@ -52,18 +48,18 @@ The user can switch to a summary view that shows cities and all bands without pe
 - A selected node and its immediate neighbors are emphasized; unrelated nodes are visually dimmed where applicable.
 - Keyboard users can focus a node and activate it with Enter or Space.
 
-### FR-07: Search
+### FR-06: Search
 
 Search matches city, band, person, and record-label names. Selecting a result focuses that item even if the item is not in the current overview filter.
 
-### FR-08: Zoom and pan
+### FR-07: Zoom, pan, and layout
 
-- The mouse wheel zooms around the pointer position.
+- The graph uses a force-directed layout that spreads connected nodes and can be rearranged by dragging nodes.
+- The mouse wheel zooms the graph; dragging the background pans it.
 - Zoom-in, zoom-out, and fit controls are available.
-- Holding the left mouse button and dragging pans the graph.
-- A click selects a node; movement past the drag threshold pans and must not select the node beneath the pointer.
+- Clicking a node selects it; dragging a node moves it without changing selection.
 
-### FR-09: Record-label layer
+### FR-08: Record-label layer
 
 - Record labels and album records are stored in separate JSON files. Each album references one band and one label, with a year and source URL; optional producer names can be added to the album record.
 - A band can have albums with different labels over time, and one label can be connected to many bands through their albums.
@@ -72,13 +68,13 @@ Search matches city, band, person, and record-label names. Selecting a result fo
 - Record-label links use a distinct amber color and dashed stroke. Selecting a label shows all bands connected through album records, with album titles and years; selecting a band shows its label history while the layer is enabled.
 - Album records include a source URL for the supporting Wikipedia article. Goldcard retains the AllMusic source explicitly requested for that band.
 
-### FR-10: Member status
+### FR-09: Member status
 
 Memberships marked `current` are visually emphasized. Memberships marked `former` are gray and italicized. A person's status is specific to that band relationship.
 
-### FR-11: Responsive and accessible interface
+### FR-10: Responsive and accessible interface
 
-The sidebar and graph adapt to narrower screens. The graph has an accessible label, nodes expose names and button semantics, and keyboard activation is supported.
+The sidebar and graph adapt to narrower screens. The graph has an accessible label and keyboard focus; a keyboard-accessible node selector supports node exploration.
 
 ## 5. Data and source requirements
 
@@ -99,9 +95,8 @@ The sidebar and graph adapt to narrower screens. The graph has an accessible lab
 
 - A fresh load starts in the full network view.
 - Bands without shared-member links are absent from the default full overview; **Show all bands** reveals them, and the control can hide them again.
-- Summary and full views remain switchable.
 - Search and node selection continue to work for all catalog entries, including hidden overview entries and record labels.
-- Wheel zoom and left-button drag pan both work, and an ordinary click still selects a node.
+- Wheel zoom, background drag-to-pan, and node dragging work independently; a click still selects a node.
 - All IDs referenced by bands, memberships, albums, and band relations resolve to existing cities, bands, people, or record labels.
 - Record-label links are hidden by default and become visible through the menu toggle in a distinct color.
 - User-facing text remains in English.
