@@ -13,14 +13,17 @@ Tasks are grouped by the current specification. Completed items describe behavio
 - [x] **APP-05** Support wheel/button zoom, background panning, node dragging, and click selection with Force Graph.
 - [x] **APP-06** Distinguish active and former member nodes visually.
 - [x] **APP-07** Load album, band, and record-label data; derive label links from album rows and keep the amber label layer hidden by default.
+- [x] **APP-08** Add an optional producer dataset, derive producer-to-band links from album credits, and provide a separate burgundy layer toggle.
 - [x] **DATA-01** Include the documented catalog of bands, cities, people, and memberships, with new band sources pointing to Wikipedia.
 
 ## Follow-up work
 
 - [ ] **DATA-02** Add a repeatable data-integrity command that validates JSON, unique IDs, city references, membership references, and duplicate person-band pairs.
 - [ ] **DATA-03** Audit existing band and city records for direct Wikipedia source URLs and fill missing sources where they can be verified.
+- [ ] **DATA-04** Add producer credits for the remaining album records when they can be verified against Wikipedia sources.
 - [ ] **UX-01** Decide whether the “1988–1998” header accurately describes the wider catalog; update the product spec and UI together after that decision.
 - [ ] **A11Y-01** Verify graph interactions with keyboard navigation and a screen reader, and document supported behavior.
+- [ ] **UX-02** Add a legend in the left column explaining solid (`────`) and dashed (`- - -`) relationship lines, including the record-label link color.
 
 ## Completion criteria for follow-up tasks
 

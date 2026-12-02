@@ -1,7 +1,7 @@
 # Product Specification: Grunge Network
 
 **Status:** Current implementation documented  
-**Last updated:** 2026-11-26
+**Last updated:** 2026-12-02
 
 ## 1. Purpose
 
@@ -26,7 +26,7 @@ Grunge Network is a static, browser-based explorer for relationships among bands
 
 ### FR-01: Load the catalog
 
-On startup, fetch `people.json`, `bands.json`, `cities.json`, and `memberships.json` from `data/`, plus optional `record-labels.json`, `albums.json`, and `band-relations.json` datasets. Render the main graph when the core files load; if optional label data is unavailable, leave the graph usable and disable the label toggle.
+On startup, fetch `people.json`, `bands.json`, `cities.json`, and `memberships.json` from `data/`, plus optional `record-labels.json`, `producers.json`, `albums.json`, and `band-relations.json` datasets. Render the main graph when the core files load; if optional label or producer data is unavailable, leave the graph usable and disable the corresponding toggle.
 
 ### FR-02: Default network view
 
@@ -50,7 +50,7 @@ The full overview provides a **Show all bands** control. It reveals bands withou
 
 ### FR-06: Search
 
-Search matches city, band, person, and record-label names. Selecting a result focuses that item even if the item is not in the current overview filter.
+Search matches city, band, person, record-label, and producer names. Selecting a result focuses that item even if the item is not in the current overview filter.
 
 ### FR-07: Zoom, pan, and layout
 
@@ -61,18 +61,27 @@ Search matches city, band, person, and record-label names. Selecting a result fo
 
 ### FR-08: Record-label layer
 
-- Record labels and album records are stored in separate JSON files. Each album references one band and one label, with a year and source URL; optional producer names can be added to the album record.
+- Record labels, producers, and album records are stored in separate JSON files. Each album references one band and one label, with a year and source URL; producer IDs are listed in the album's `producers` array.
 - A band can have albums with different labels over time, and one label can be connected to many bands through their albums.
 - Bands can be connected by sourced direct relations such as performing on the same bill, touring together, appearing on one compilation, or sharing a recording credit. These relations are included in the connected overview and selected-band view.
 - The label layer is hidden on initial load. A menu control toggles the layer without removing the base city, band, and person graph.
 - Record-label links use a distinct amber color and dashed stroke. Selecting a label shows all bands connected through album records, with album titles and years; selecting a band shows its label history while the layer is enabled.
 - Album records include a source URL for the supporting Wikipedia article. Goldcard retains the AllMusic source explicitly requested for that band.
 
-### FR-09: Member status
+### FR-09: Producer layer
+
+- Producers are stored in `producers.json`; album records reference producers by ID in their `producers` array.
+- The producer layer is disabled on initial load and has its own menu toggle.
+- Producer nodes and their band links use a burgundy color distinct from label and band-relation edges.
+- Selecting a producer shows the bands and credited album titles and years. Selecting a band shows producer credits when the producer layer is enabled.
+- Producer relationships are derived from album credits and deduplicated to one edge per band-producer pair.
+- Producer and album credits include Wikipedia source URLs.
+
+### FR-10: Member status
 
 Memberships marked `current` are visually emphasized. Memberships marked `former` are gray and italicized. A person's status is specific to that band relationship.
 
-### FR-10: Responsive and accessible interface
+### FR-11: Responsive and accessible interface
 
 The sidebar and graph adapt to narrower screens. The graph has an accessible label and keyboard focus; a keyboard-accessible node selector supports node exploration.
 
@@ -80,6 +89,7 @@ The sidebar and graph adapt to narrower screens. The graph has an accessible lab
 
 - Wikipedia is the project's required reference source for band, member, city-of-origin, role, and date facts.
 - New or materially updated band records should include a direct Wikipedia URL in their `source` property. Use the corresponding band article for roster and timeline facts; use a person article only when it supports a person-specific fact.
+- New producer records should include a direct Wikipedia URL in `source`, and album producer IDs must be supported by the album's cited source.
 - Do not infer a relationship from a band's genre or location alone. A member-to-band relationship must be supported by the reference source.
 - `null` for a membership or band's `to` year means ongoing/present in the UI.
 - Record known inactive periods in `periods` when a band's history is discontinuous and the detail view needs to communicate those periods.
@@ -95,10 +105,11 @@ The sidebar and graph adapt to narrower screens. The graph has an accessible lab
 
 - A fresh load starts in the full network view.
 - Bands without shared-member links are absent from the default full overview; **Show all bands** reveals them, and the control can hide them again.
-- Search and node selection continue to work for all catalog entries, including hidden overview entries and record labels.
+- Search and node selection continue to work for all catalog entries, including hidden overview entries, record labels, and producers.
 - Wheel zoom, background drag-to-pan, and node dragging work independently; a click still selects a node.
-- All IDs referenced by bands, memberships, albums, and band relations resolve to existing cities, bands, people, or record labels.
+- All IDs referenced by bands, memberships, albums, and band relations resolve to existing cities, bands, people, record labels, or producers.
 - Record-label links are hidden by default and become visible through the menu toggle in a distinct color.
+- Producer links are hidden by default and become visible through a separate burgundy menu toggle.
 - User-facing text remains in English.
 
 ## 8. Known product question

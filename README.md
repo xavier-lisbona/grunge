@@ -12,9 +12,10 @@ Static GitHub Pages example.
 - `data/memberships.json` — person-to-band relationships
 - `data/band-relations.json` — sourced direct links between bands, such as shared shows, tours, compilations, or recording credits
 - `data/record-labels.json` — record labels
-- `data/albums.json` — album-to-band and album-to-label relationships, with years, sources, and optional producer credits
+- `data/producers.json` — credited music producers
+- `data/albums.json` — album-to-band, album-to-label, and album-to-producer relationships, with years and sources
 
-The example uses HTML, CSS, and JavaScript; it needs no backend. Force Graph 1.52.1 is loaded from jsDelivr. The graph uses a force-directed canvas layout with wheel zoom, background panning, draggable nodes, and clickable node selection.
+The example uses HTML, CSS, and JavaScript; it needs no backend. Force Graph 1.52.1 is loaded from jsDelivr. The graph uses a force-directed canvas layout with wheel zoom, background panning, draggable nodes, and clickable node selection. Record-label links and producer links each have a separate, disabled-by-default toggle; producers use burgundy nodes and links.
 
 ## Data criteria
 
