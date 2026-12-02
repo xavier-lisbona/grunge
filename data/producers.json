@@ -7,5 +7,14 @@
   {"id":"michael-beinhorn","name":"Michael Beinhorn","source":"https://en.wikipedia.org/wiki/Michael_Beinhorn"},
   {"id":"dave-jerden","name":"Dave Jerden","source":"https://en.wikipedia.org/wiki/Dave_Jerden"},
   {"id":"jack-endino","name":"Jack Endino","source":"https://en.wikipedia.org/wiki/Jack_Endino"},
-  {"id":"kramer","name":"Kramer","source":"https://en.wikipedia.org/wiki/Kramer_(musician)"}
+  {"id":"kramer","name":"Kramer","source":"https://en.wikipedia.org/wiki/Kramer_(musician)"},
+  {"name":"Terry Date","source":"https://en.wikipedia.org/wiki/Terry_Date","id":"terry-date"},
+  {"name":"Rick Parashar","source":"https://en.wikipedia.org/wiki/Rick_Parashar","id":"rick-parashar"},
+  {"name":"Butch Vig","source":"https://en.wikipedia.org/wiki/Butch_Vig","id":"butch-vig"},
+  {"name":"Dave Grohl","source":"https://en.wikipedia.org/wiki/Dave_Grohl","id":"dave-grohl"},
+  {"name":"Barrett Jones","source":"https://en.wikipedia.org/wiki/Foo_Fighters_(album)","id":"barrett-jones"},
+  {"name":"Gil Norton","source":"https://en.wikipedia.org/wiki/Gil_Norton","id":"gil-norton"},
+  {"name":"Rick Rubin","source":"https://en.wikipedia.org/wiki/Rick_Rubin","id":"rick-rubin"},
+  {"id":"nick-raskulinecz","name":"Nick Raskulinecz","source":"https://en.wikipedia.org/wiki/Nick_Raskulinecz"},
+  {"id":"andrew-watt","name":"Andrew Watt","source":"https://en.wikipedia.org/wiki/Andrew_Watt_(musician)"}
 ]
