@@ -184,5 +184,60 @@
   {"person":"steven-birch","band":"audio-learning-center","from":1998,"to":2004,"status":"former","role":"guitar / backing vocals"},
   {"person":"paul-johnson","band":"audio-learning-center","from":1998,"to":2004,"status":"former","role":"drums"}
 ,
-  {"person":"charlie-campbell","band":"goldcard","from":1995,"to":2003,"status":"former","role":"primary artist"}
+  {"person":"charlie-campbell","band":"goldcard","from":1995,"to":2003,"status":"former","role":"primary artist"},
+  {"person":"courtney-love","band":"hole","from":1989,"to":2012,"status":"former","role":"vocals / guitar"},
+  {"person":"eric-erlandson","band":"hole","from":1989,"to":2002,"status":"former","role":"guitar"},
+  {"person":"jill-emery","band":"hole","from":1990,"to":1992,"status":"former","role":"bass"},
+  {"person":"caroline-rue","band":"hole","from":1990,"to":1992,"status":"former","role":"drums"},
+  {"person":"kristen-pfaff","band":"hole","from":1993,"to":1994,"status":"former","role":"bass"},
+  {"person":"patty-schemel","band":"hole","from":1992,"to":1997,"status":"former","role":"drums"},
+  {"person":"melissa-auf-der-maur","band":"hole","from":1994,"to":1999,"status":"former","role":"bass / backing vocals"},
+  {"person":"melissa-auf-der-maur","band":"smashing-pumpkins","from":2000,"to":2001,"status":"former","role":"bass"},
+  {"person":"donita-sparks","band":"l7","from":1985,"to":null,"status":"current","role":"vocals / guitar"},
+  {"person":"suzi-gardner","band":"l7","from":1985,"to":null,"status":"current","role":"guitar / vocals"},
+  {"person":"jennifer-finch","band":"l7","from":1986,"to":1996,"status":"former","role":"bass / vocals"},
+  {"person":"roy-koutsky","band":"l7","from":1986,"to":1988,"status":"former","role":"drums"},
+  {"person":"demetra-plakas","band":"l7","from":1989,"to":null,"status":"current","role":"drums / vocals"},
+  {"person":"greta-brinkman","band":"l7","from":1996,"to":1997,"status":"former","role":"bass"},
+  {"person":"gail-greenwood","band":"l7","from":1997,"to":2001,"status":"former","role":"bass"},
+  {"person":"robert-roth","band":"truly","from":1990,"to":null,"status":"current","role":"vocals / guitar"},
+  {"person":"mark-pickerel","band":"truly","from":1990,"to":null,"status":"current","role":"drums"},
+  {"person":"hiro-yamamoto","band":"truly","from":1990,"to":1998,"status":"former","role":"bass"},
+  {"person":"chris-quinn","band":"truly","from":1990,"to":1991,"status":"former","role":"guitar"},
+  {"person":"clay-tarver","band":"bullet-lavolta","from":1987,"to":1992,"status":"former","role":"guitar"},
+  {"person":"bill-whelan","band":"bullet-lavolta","from":1987,"to":1991,"status":"former","role":"bass"},
+  {"person":"corey-brennan","band":"bullet-lavolta","from":1987,"to":1988,"status":"former","role":"guitar"},
+  {"person":"chris-guttmacher","band":"bullet-lavolta","from":1987,"to":1992,"status":"former","role":"drums"},
+  {"person":"yukki-gipe","band":"bullet-lavolta","from":1988,"to":1992,"status":"former","role":"vocals"},
+  {"person":"todd-philips","band":"bullet-lavolta","from":1988,"to":1992,"status":"former","role":"drums"},
+  {"person":"kenny-chambers","band":"bullet-lavolta","from":1988,"to":1991,"status":"former","role":"guitar"}
+  ,{"person":"mark-gentry","band":"rein-sanction","from":1981,"to":1993,"status":"former","role":"vocals / guitar"}
+  ,{"person":"brannon-gentry","band":"rein-sanction","from":1981,"to":1993,"status":"former","role":"drums"}
+  ,{"person":"ian-chase","band":"rein-sanction","from":1981,"to":1993,"status":"former","role":"bass"}
+  ,{"person":"daren-bedford","band":"rein-sanction","from":1996,"to":1996,"status":"former","role":"bass"}
+  ,{"person":"mike-brown","band":"rein-sanction","from":2006,"to":2006,"status":"former","role":"bass"}
+  ,{"person":"alex-leeser","band":"rein-sanction","from":2006,"to":2006,"status":"former","role":"piano"}
+  ,{"person":"buzz-osborne","band":"melvins","from":1983,"to":null,"status":"current","role":"guitar / vocals"}
+  ,{"person":"dale-crover","band":"melvins","from":1984,"to":null,"status":"current","role":"drums / percussion / backing vocals"}
+  ,{"person":"matt-lukin","band":"melvins","from":1983,"to":1987,"status":"former","role":"bass / backing vocals"}
+  ,{"person":"mike-dillard","band":"melvins","from":1983,"to":1984,"status":"former","role":"drums"}
+  ,{"person":"lori-black","band":"melvins","from":1987,"to":1993,"status":"former","role":"bass"}
+  ,{"person":"joe-preston","band":"melvins","from":1991,"to":1992,"status":"former","role":"bass / backing vocals"}
+  ,{"person":"mark-deutrom","band":"melvins","from":1993,"to":1998,"status":"former","role":"bass / guitar"}
+  ,{"person":"kevin-rutmanis","band":"melvins","from":1998,"to":2005,"status":"former","role":"bass"}
+  ,{"person":"steven-shane-mcdonald","band":"melvins","from":2015,"to":null,"status":"current","role":"bass / backing vocals"}
+  ,{"person":"coady-willis","band":"melvins","from":2023,"to":null,"status":"current","role":"drums / backing vocals"}
+  ,{"person":"ben-mcmillan","band":"skin-yard","from":1985,"to":1992,"status":"former","role":"vocals"}
+  ,{"person":"jack-endino","band":"skin-yard","from":1985,"to":1992,"status":"former","role":"guitar"}
+  ,{"person":"daniel-house","band":"skin-yard","from":1985,"to":1991,"status":"former","role":"bass"}
+  ,{"person":"matt-cameron","band":"skin-yard","from":1985,"to":1986,"status":"former","role":"drums"}
+  ,{"person":"steve-wied","band":"skin-yard","from":1986,"to":1986,"status":"former","role":"drums"}
+  ,{"person":"greg-gilmore","band":"skin-yard","from":1986,"to":1986,"status":"former","role":"drums"}
+  ,{"person":"jason-finn","band":"skin-yard","from":1986,"to":1987,"status":"former","role":"drums"}
+  ,{"person":"scott-mccullum","band":"skin-yard","from":1987,"to":1989,"status":"former","role":"drums"}
+  ,{"person":"barrett-martin","band":"skin-yard","from":1990,"to":1992,"status":"former","role":"drums"}
+  ,{"person":"pat-pedersen","band":"skin-yard","from":1991,"to":1992,"status":"former","role":"bass"}
+  ,{"person":"steve-albini","band":"shellac","from":1992,"to":2024,"status":"former","role":"guitar / vocals / recording engineer"}
+  ,{"person":"bob-weston","band":"shellac","from":1992,"to":2024,"status":"former","role":"bass / vocals / recording engineer"}
+  ,{"person":"todd-trainer","band":"shellac","from":1992,"to":2024,"status":"former","role":"drums / vocals"}
 ]

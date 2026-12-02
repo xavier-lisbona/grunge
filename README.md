@@ -10,6 +10,7 @@ Static GitHub Pages example.
 - `data/bands.json` — bands and their cities of origin
 - `data/cities.json` — cities
 - `data/memberships.json` — person-to-band relationships
+- `data/band-relations.json` — sourced direct links between bands, such as shared shows, tours, compilations, or recording credits
 - `data/record-labels.json` — record labels
 - `data/albums.json` — album-to-band and album-to-label relationships, with years, sources, and optional producer credits
 

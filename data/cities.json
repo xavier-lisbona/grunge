@@ -14,4 +14,7 @@
 {"id":"san-diego","name":"San Diego","country":"United States","source":"https://en.wikipedia.org/wiki/Stone_Temple_Pilots"},
   {"id":"rancho-santa-margarita","name":"Rancho Santa Margarita","country":"United States","source":"https://en.wikipedia.org/wiki/Velvet_Revolver"},
   {"id":"cleveland","name":"Cleveland","country":"United States","source":"https://en.wikipedia.org/wiki/Filter_(band)"}
+  ,{"id":"boston","name":"Boston","country":"United States","source":"https://en.wikipedia.org/wiki/Bullet_LaVolta"}
+  ,{"id":"jacksonville","name":"Jacksonville","country":"United States","source":"https://en.wikipedia.org/wiki/Rein_Sanction"}
+  ,{"id":"montesano","name":"Montesano","country":"United States","source":"https://en.wikipedia.org/wiki/Melvins"}
 ]

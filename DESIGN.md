@@ -5,12 +5,12 @@
 
 ## 1. System shape
 
-The app is a static client-side site. `index.html` loads one stylesheet, one JavaScript file, and six JSON datasets. The browser fetches the data, derives a graph for the current view, lays out the nodes, and renders the result as SVG. GitHub Pages can serve the project without a backend or compilation step.
+The app is a static client-side site. `index.html` loads one stylesheet, one JavaScript file, and seven JSON datasets. The browser fetches the data, derives a graph for the current view, lays out the nodes, and renders the result as SVG. GitHub Pages can serve the project without a backend or compilation step.
 
 ```text
 index.html
   ├── css/style.css
-  ├── js/app.js ── fetches ── data/{people,bands,cities,memberships,record-labels,albums}.json
+  ├── js/app.js ── fetches ── data/{people,bands,cities,memberships,record-labels,albums,band-relations}.json
   └── SVG graph + sidebar controls
 ```
 
@@ -50,6 +50,10 @@ A person is a reusable node shared across all band relationships.
 
 Each record joins one person to one band. `status` is `current` or `former`; `role` is presentation text. The same person can have memberships in multiple bands, which is how the overview derives band-to-band connections.
 
+### Band relation (`data/band-relations.json`)
+
+Each record links two bands through a documented connection, such as a shared bill, tour, compilation, or recording credit. The overview includes these bands in the connected view, and selecting a band shows its directly related bands. `type`, `description`, `year`, and `source` document why the edge exists.
+
 ### Record label (`data/record-labels.json`)
 
 ```json
@@ -86,7 +90,7 @@ Each row links one release to one band and one label. Album records are the sour
 - Person selected: show the person's bands, those bands' cities, and the person.
 - Label selected: show the label and all bands represented by its album records.
 
-For the connected full overview, `overview()` counts memberships by person. A band is considered connected when one of its members has a membership in at least one other band. The connected set is built from the shared-person links. With **Show all bands** enabled, every band and its member relationships are included. The summary view includes all bands and omits people. When the label-layer toggle is enabled, labels represented by album records for bands in the current graph context are included. Selecting a label uses its full album catalog, independent of overview filtering.
+For the connected full overview, `overview()` counts memberships by person and combines shared-person links with documented band relations. With **Show all bands** enabled, every band and its member relationships are included. The summary view includes all bands and omits people. When the label-layer toggle is enabled, labels represented by album records for bands in the current graph context are included. Selecting a label uses its full album catalog, independent of overview filtering.
 
 ## 4. Layout and SVG rendering
 

@@ -1,0 +1,65 @@
+[
+  {
+    "id": "l7-nirvana-uk-shows",
+    "from": "l7",
+    "to": "nirvana",
+    "type": "performed-with",
+    "description": "L7 opened several UK dates for Nirvana",
+    "year": 1990,
+    "source": "https://en.wikipedia.org/wiki/L7_(band)"
+  },
+  {
+    "id": "bullet-lavolta-nirvana-show",
+    "from": "bullet-lavolta",
+    "to": "nirvana",
+    "type": "shared-bill",
+    "description": "Played the same show",
+    "year": 1991,
+    "source": "https://en.wikipedia.org/wiki/Bullet_LaVolta"
+  },
+  {
+    "id": "bullet-lavolta-smashing-pumpkins-show",
+    "from": "bullet-lavolta",
+    "to": "smashing-pumpkins",
+    "type": "shared-bill",
+    "description": "Smashing Pumpkins opened the show",
+    "year": 1991,
+    "source": "https://en.wikipedia.org/wiki/Bullet_LaVolta"
+  },
+  {
+    "id": "seaweed-screaming-trees-tour",
+    "from": "seaweed",
+    "to": "screaming-trees",
+    "type": "opened-for",
+    "description": "Opened for Screaming Trees throughout the year",
+    "year": 1996,
+    "source": "https://en.wikipedia.org/wiki/Seaweed_(band)"
+  },
+  {
+    "id": "melvins-nirvana-dale-crover-session",
+    "from": "melvins",
+    "to": "nirvana",
+    "type": "session-musician",
+    "description": "Melvins drummer Dale Crover played drums on an early Nirvana demo and show",
+    "year": 1988,
+    "source": "https://en.wikipedia.org/wiki/Melvins"
+  },
+  {
+    "id": "skin-yard-melvins-deep-six",
+    "from": "skin-yard",
+    "to": "melvins",
+    "type": "shared-compilation",
+    "description": "Both bands contributed tracks to the Deep Six compilation",
+    "year": 1986,
+    "source": "https://en.wikipedia.org/wiki/Skin_Yard"
+  },
+  {
+    "id": "shellac-nirvana-in-utero",
+    "from": "shellac",
+    "to": "nirvana",
+    "type": "recording-engineer",
+    "description": "Shellac member Steve Albini engineered Nirvana's In Utero",
+    "year": 1993,
+    "source": "https://en.wikipedia.org/wiki/In_Utero"
+  }
+]

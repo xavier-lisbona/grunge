@@ -26,7 +26,7 @@ Grunge Network is a static, browser-based explorer for relationships among bands
 
 ### FR-01: Load the catalog
 
-On startup, fetch `people.json`, `bands.json`, `cities.json`, and `memberships.json` from `data/`, plus the optional `record-labels.json` and `albums.json` datasets. Render the main graph when the core files load; if optional label data is unavailable, leave the graph usable and disable the label toggle.
+On startup, fetch `people.json`, `bands.json`, `cities.json`, and `memberships.json` from `data/`, plus optional `record-labels.json`, `albums.json`, and `band-relations.json` datasets. Render the main graph when the core files load; if optional label data is unavailable, leave the graph usable and disable the label toggle.
 
 ### FR-02: Default network view
 
@@ -67,6 +67,7 @@ Search matches city, band, person, and record-label names. Selecting a result fo
 
 - Record labels and album records are stored in separate JSON files. Each album references one band and one label, with a year and source URL; optional producer names can be added to the album record.
 - A band can have albums with different labels over time, and one label can be connected to many bands through their albums.
+- Bands can be connected by sourced direct relations such as performing on the same bill, touring together, appearing on one compilation, or sharing a recording credit. These relations are included in the connected overview and selected-band view.
 - The label layer is hidden on initial load. A menu control toggles the layer without removing the base city, band, and person graph.
 - Record-label links use a distinct amber color and dashed stroke. Selecting a label shows all bands connected through album records, with album titles and years; selecting a band shows its label history while the layer is enabled.
 - Album records include a source URL for the supporting Wikipedia article. Goldcard retains the AllMusic source explicitly requested for that band.
@@ -101,7 +102,7 @@ The sidebar and graph adapt to narrower screens. The graph has an accessible lab
 - Summary and full views remain switchable.
 - Search and node selection continue to work for all catalog entries, including hidden overview entries and record labels.
 - Wheel zoom and left-button drag pan both work, and an ordinary click still selects a node.
-- All IDs referenced by bands, memberships, and albums resolve to existing cities, bands, people, or record labels.
+- All IDs referenced by bands, memberships, albums, and band relations resolve to existing cities, bands, people, or record labels.
 - Record-label links are hidden by default and become visible through the menu toggle in a distinct color.
 - User-facing text remains in English.
 

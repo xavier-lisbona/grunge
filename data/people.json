@@ -139,5 +139,51 @@
 {"id":"charlie-campbell","name":"Charlie Campbell"},
   {"id":"chris-brady","name":"Chris Brady"},
   {"id":"david-triebwasser","name":"David Triebwasser"},
-  {"id":"paul-johnson","name":"Paul Johnson"}
+  {"id":"paul-johnson","name":"Paul Johnson"},
+  {"id":"courtney-love","name":"Courtney Love","source":"https://en.wikipedia.org/wiki/Hole_(band)"},
+  {"id":"eric-erlandson","name":"Eric Erlandson","source":"https://en.wikipedia.org/wiki/Hole_(band)"},
+  {"id":"jill-emery","name":"Jill Emery","source":"https://en.wikipedia.org/wiki/Hole_(band)"},
+  {"id":"caroline-rue","name":"Caroline Rue","source":"https://en.wikipedia.org/wiki/Hole_(band)"},
+  {"id":"kristen-pfaff","name":"Kristen Pfaff","source":"https://en.wikipedia.org/wiki/Hole_(band)"},
+  {"id":"patty-schemel","name":"Patty Schemel","source":"https://en.wikipedia.org/wiki/Hole_(band)"},
+  {"id":"melissa-auf-der-maur","name":"Melissa Auf der Maur","source":"https://en.wikipedia.org/wiki/Hole_(band)"},
+  {"id":"donita-sparks","name":"Donita Sparks","source":"https://en.wikipedia.org/wiki/L7_(band)"},
+  {"id":"suzi-gardner","name":"Suzi Gardner","source":"https://en.wikipedia.org/wiki/L7_(band)"},
+  {"id":"jennifer-finch","name":"Jennifer Finch","source":"https://en.wikipedia.org/wiki/L7_(band)"},
+  {"id":"roy-koutsky","name":"Roy Koutsky","source":"https://en.wikipedia.org/wiki/L7_(band)"},
+  {"id":"demetra-plakas","name":"Demetra Plakas","source":"https://en.wikipedia.org/wiki/L7_(band)"},
+  {"id":"greta-brinkman","name":"Greta Brinkman","source":"https://en.wikipedia.org/wiki/L7_(band)"},
+  {"id":"gail-greenwood","name":"Gail Greenwood","source":"https://en.wikipedia.org/wiki/L7_(band)"},
+  {"id":"robert-roth","name":"Robert Roth","source":"https://en.wikipedia.org/wiki/Truly_(band)"},
+  {"id":"chris-quinn","name":"Chris Quinn","source":"https://en.wikipedia.org/wiki/Truly_(band)"},
+  {"id":"clay-tarver","name":"Clay Tarver","source":"https://en.wikipedia.org/wiki/Bullet_LaVolta"},
+  {"id":"bill-whelan","name":"Bill Whelan","source":"https://en.wikipedia.org/wiki/Bullet_LaVolta"},
+  {"id":"corey-brennan","name":"Corey Brennan","source":"https://en.wikipedia.org/wiki/Bullet_LaVolta"},
+  {"id":"chris-guttmacher","name":"Chris Guttmacher","source":"https://en.wikipedia.org/wiki/Bullet_LaVolta"},
+  {"id":"yukki-gipe","name":"Yukki Gipe","source":"https://en.wikipedia.org/wiki/Bullet_LaVolta"},
+  {"id":"todd-philips","name":"Todd Philips","source":"https://en.wikipedia.org/wiki/Bullet_LaVolta"},
+  {"id":"kenny-chambers","name":"Kenny Chambers","source":"https://en.wikipedia.org/wiki/Bullet_LaVolta"}
+  ,{"id":"mark-gentry","name":"Mark Gentry","source":"https://en.wikipedia.org/wiki/Rein_Sanction"}
+  ,{"id":"brannon-gentry","name":"Brannon Gentry","source":"https://en.wikipedia.org/wiki/Rein_Sanction"}
+  ,{"id":"ian-chase","name":"Ian Chase","source":"https://en.wikipedia.org/wiki/Rein_Sanction"}
+  ,{"id":"daren-bedford","name":"Daren Bedford","source":"https://en.wikipedia.org/wiki/Rein_Sanction"}
+  ,{"id":"mike-brown","name":"Mike Brown","source":"https://en.wikipedia.org/wiki/Rein_Sanction"}
+  ,{"id":"alex-leeser","name":"Alex Leeser","source":"https://en.wikipedia.org/wiki/Rein_Sanction"}
+  ,{"id":"buzz-osborne","name":"Buzz Osborne","source":"https://en.wikipedia.org/wiki/Melvins"}
+  ,{"id":"mike-dillard","name":"Mike Dillard","source":"https://en.wikipedia.org/wiki/Melvins"}
+  ,{"id":"lori-black","name":"Lori Black","source":"https://en.wikipedia.org/wiki/Melvins"}
+  ,{"id":"joe-preston","name":"Joe Preston","source":"https://en.wikipedia.org/wiki/Melvins"}
+  ,{"id":"mark-deutrom","name":"Mark Deutrom","source":"https://en.wikipedia.org/wiki/Melvins"}
+  ,{"id":"kevin-rutmanis","name":"Kevin Rutmanis","source":"https://en.wikipedia.org/wiki/Melvins"}
+  ,{"id":"steven-shane-mcdonald","name":"Steven Shane McDonald","source":"https://en.wikipedia.org/wiki/Melvins"}
+  ,{"id":"coady-willis","name":"Coady Willis","source":"https://en.wikipedia.org/wiki/Melvins"}
+  ,{"id":"ben-mcmillan","name":"Ben McMillan","source":"https://en.wikipedia.org/wiki/Skin_Yard"}
+  ,{"id":"jack-endino","name":"Jack Endino","source":"https://en.wikipedia.org/wiki/Skin_Yard"}
+  ,{"id":"daniel-house","name":"Daniel House","source":"https://en.wikipedia.org/wiki/Skin_Yard"}
+  ,{"id":"jason-finn","name":"Jason Finn","source":"https://en.wikipedia.org/wiki/Skin_Yard"}
+  ,{"id":"scott-mccullum","name":"Scott McCullum","source":"https://en.wikipedia.org/wiki/Skin_Yard"}
+  ,{"id":"pat-pedersen","name":"Pat Pedersen","source":"https://en.wikipedia.org/wiki/Skin_Yard"}
+  ,{"id":"steve-albini","name":"Steve Albini","source":"https://en.wikipedia.org/wiki/Shellac_(band)"}
+  ,{"id":"bob-weston","name":"Bob Weston","source":"https://en.wikipedia.org/wiki/Shellac_(band)"}
+  ,{"id":"todd-trainer","name":"Todd Trainer","source":"https://en.wikipedia.org/wiki/Shellac_(band)"}
 ]

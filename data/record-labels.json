@@ -188,5 +188,26 @@
     "id": "bmg",
     "name": "BMG",
     "source": "https://en.wikipedia.org/wiki/BMG_Rights_Management"
-  }
+  },
+  {"id":"slash-records","name":"Slash Records","source":"https://en.wikipedia.org/wiki/L7_discography"},
+  {"id":"wax-tadpole-records","name":"Wax Tadpole Records","source":"https://en.wikipedia.org/wiki/L7_discography"},
+  {"id":"blackheart-records","name":"Blackheart Records","source":"https://en.wikipedia.org/wiki/L7_discography"},
+  {"id":"mercury-records","name":"Mercury Records","source":"https://en.wikipedia.org/wiki/Hole_discography"},
+  {"id":"thick-records","name":"Thick Records","source":"https://en.wikipedia.org/wiki/Truly_(band)"},
+  {"id":"cargo-headhunter","name":"Cargo/Headhunter UK","source":"https://en.wikipedia.org/wiki/Truly_(band)"},
+  {"id":"taang-records","name":"Taang! Records","source":"https://en.wikipedia.org/wiki/Bullet_LaVolta"},
+  {"id":"metal-blade-records","name":"Metal Blade Records","source":"https://en.wikipedia.org/wiki/Bullet_LaVolta"},
+  {"id":"matador-records","name":"Matador Records","source":"https://en.wikipedia.org/wiki/Bullet_LaVolta"}
+  ,{"id":"epitaph-records","name":"Epitaph Records","source":"https://en.wikipedia.org/wiki/L7_discography"}
+  ,{"id":"alchemy-records","name":"Alchemy Records","source":"https://en.wikipedia.org/wiki/Melvins_discography"}
+  ,{"id":"boner-records","name":"Boner Records","source":"https://en.wikipedia.org/wiki/Melvins_discography"}
+  ,{"id":"amphetamine-reptile-records","name":"Amphetamine Reptile Records","source":"https://en.wikipedia.org/wiki/Melvins_discography"}
+  ,{"id":"cz-records","name":"C/Z Records","source":"https://en.wikipedia.org/wiki/Skin_Yard"}
+  ,{"id":"toxic-shock-records","name":"Toxic Shock Records","source":"https://en.wikipedia.org/wiki/Skin_Yard"}
+  ,{"id":"cruz-records","name":"Cruz Records","source":"https://en.wikipedia.org/wiki/Skin_Yard"}
+  ,{"id":"touch-and-go-records","name":"Touch and Go Records","source":"https://en.wikipedia.org/wiki/Shellac_discography"}
+  ,{"id":"tupelo-records","name":"Tupelo Records","source":"https://en.wikipedia.org/wiki/Seaweed_(band)"}
+  ,{"id":"wsup","name":"W'Sup","source":"https://en.wikipedia.org/wiki/Rein_Sanction"}
+  ,{"id":"souldier-records","name":"Souldier Records","source":"https://en.wikipedia.org/wiki/Rein_Sanction"}
+  ,{"id":"flotation-records","name":"Flotation Records","source":"https://en.wikipedia.org/wiki/Rein_Sanction"}
 ]

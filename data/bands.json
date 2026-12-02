@@ -102,7 +102,9 @@
     "name": "Seaweed",
     "city": "tacoma",
     "from": 1989,
-    "to": 2014
+    "to": 2014,
+    "periods": [{"from":1989,"to":1999},{"from":2007,"to":2014}],
+    "source": "https://en.wikipedia.org/wiki/Seaweed_(band)"
   },
   {
     "id": "sunny-day-real-estate",
@@ -139,4 +141,12 @@
   {"id":"audio-learning-center","name":"Audio Learning Center","city":"portland","from":1998,"to":2004,"source":"https://en.wikipedia.org/wiki/Audio_Learning_Center"}
 ,
   {"id":"goldcard","name":"Goldcard","city":"portland","from":1995,"to":2003,"source":"https://www.allmusic.com/artist/goldcard-mn0001380405"}
+  ,{"id":"hole","name":"Hole","city":"los-angeles","from":1989,"to":2012,"periods":[{"from":1989,"to":2002},{"from":2009,"to":2012}],"source":"https://en.wikipedia.org/wiki/Hole_(band)"}
+  ,{"id":"l7","name":"L7","city":"los-angeles","from":1985,"to":null,"periods":[{"from":1985,"to":2001},{"from":2014,"to":null}],"source":"https://en.wikipedia.org/wiki/L7_(band)"}
+  ,{"id":"truly","name":"Truly","city":"seattle","from":1990,"to":null,"periods":[{"from":1990,"to":1998},{"from":2000,"to":2000},{"from":2008,"to":null}],"source":"https://en.wikipedia.org/wiki/Truly_(band)"}
+  ,{"id":"bullet-lavolta","name":"Bullet LaVolta","city":"boston","from":1987,"to":1992,"source":"https://en.wikipedia.org/wiki/Bullet_LaVolta"}
+  ,{"id":"rein-sanction","name":"Rein Sanction","city":"jacksonville","from":1981,"to":2006,"periods":[{"from":1981,"to":1993},{"from":1996,"to":1996},{"from":2006,"to":2006}],"source":"https://en.wikipedia.org/wiki/Rein_Sanction"}
+  ,{"id":"melvins","name":"Melvins","city":"montesano","from":1983,"to":null,"source":"https://en.wikipedia.org/wiki/Melvins"}
+  ,{"id":"shellac","name":"Shellac","city":"chicago","from":1992,"to":2024,"source":"https://en.wikipedia.org/wiki/Shellac_(band)"}
+  ,{"id":"skin-yard","name":"Skin Yard","city":"seattle","from":1985,"to":1992,"source":"https://en.wikipedia.org/wiki/Skin_Yard"}
 ]
