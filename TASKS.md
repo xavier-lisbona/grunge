@@ -20,7 +20,7 @@ Tasks are grouped by the current specification. Completed items describe behavio
 
 - [ ] **DATA-02** Add a repeatable data-integrity command that validates JSON, unique IDs, city references, membership references, and duplicate person-band pairs.
 - [ ] **DATA-03** Audit existing band and city records for direct Wikipedia source URLs and fill missing sources where they can be verified.
-- [ ] **DATA-04** Add producer credits for the remaining album records when they can be verified against Wikipedia sources.
+- [ ] **DATA-04** Add producer credits for remaining album records when they are listed in Wikipedia or AllMusic album credits.
 - [ ] **UX-01** Decide whether the “1988–1998” header accurately describes the wider catalog; update the product spec and UI together after that decision.
 - [ ] **A11Y-01** Verify graph interactions with keyboard navigation and a screen reader, and document supported behavior.
 - [ ] **UX-02** Add a legend in the left column explaining solid (`────`) and dashed (`- - -`) relationship lines, including the record-label link color.

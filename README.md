@@ -19,7 +19,7 @@ The example uses HTML, CSS, and JavaScript; it needs no backend. Force Graph 1.5
 
 ## Data criteria
 
-`current` indicates that a person remains in the lineup, while `former` indicates they left it. The interface displays former members in gray italics. Member and album information uses the cited Wikipedia articles, except Goldcard, which uses the AllMusic source requested for that band. Record-label links are derived from album records in the optional graph layer.
+`current` indicates that a person remains in the lineup, while `former` indicates they left it. The interface displays former members in gray italics. Member information uses the cited Wikipedia articles. Album producer credits use Wikipedia or AllMusic credit pages; Goldcard uses the AllMusic source requested for that band. Record-label links are derived from album records in the optional graph layer.
 
 ## Project specifications
 

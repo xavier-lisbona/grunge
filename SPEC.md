@@ -75,7 +75,7 @@ Search matches city, band, person, record-label, and producer names. Selecting a
 - Producer nodes and their band links use a burgundy color distinct from label and band-relation edges.
 - Selecting a producer shows the bands and credited album titles and years. Selecting a band shows producer credits when the producer layer is enabled.
 - Producer relationships are derived from album credits and deduplicated to one edge per band-producer pair.
-- Producer and album credits include Wikipedia source URLs.
+- Producer and album credits include source URLs from Wikipedia or AllMusic album credits.
 
 ### FR-10: Member status
 
@@ -89,7 +89,7 @@ The sidebar and graph adapt to narrower screens. The graph has an accessible lab
 
 - Wikipedia is the project's required reference source for band, member, city-of-origin, role, and date facts.
 - New or materially updated band records should include a direct Wikipedia URL in their `source` property. Use the corresponding band article for roster and timeline facts; use a person article only when it supports a person-specific fact.
-- New producer records should include a direct Wikipedia URL in `source`, and album producer IDs must be supported by the album's cited source.
+- New producer records should include a direct Wikipedia or AllMusic URL in `source`, and album producer IDs must be supported by the album's cited source.
 - Do not infer a relationship from a band's genre or location alone. A member-to-band relationship must be supported by the reference source.
 - `null` for a membership or band's `to` year means ongoing/present in the UI.
 - Record known inactive periods in `periods` when a band's history is discontinuous and the detail view needs to communicate those periods.
