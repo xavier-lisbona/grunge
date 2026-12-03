@@ -31,7 +31,7 @@
   {"id":"mother-love-bone-apple","title":"Apple","year":1990,"band":"mother-love-bone","label":"stardog-mercury","producers":["bruce-calder","mark-dearnley"],"source":"https://www.allmusic.com/album/r13503"},
   {"id":"green-river-come-on-down","title":"Come on Down","year":1985,"band":"green-river","label":"homestead-records","producers":["chris-hanzsek"],"source":"https://www.allmusic.com/album/r8681"},
   {"id":"green-river-rehab-doll","title":"Rehab Doll","year":1988,"band":"green-river","label":"sub-pop","producers":["bruce-calder"],"source":"https://www.allmusic.com/album/rehab-doll-mw0000854412"},
-  {"id":"mad-season-above","title":"Above","year":1995,"band":"mad-season","label":"columbia-records","producers":[],"source":"https://en.wikipedia.org/wiki/Above_(Mad_Season_album)"},
+  {"id":"mad-season-above","title":"Above","year":1995,"band":"mad-season","label":"columbia-records","producers":["barrett-martin","brett-eliason","john-saunders","layne-staley","mike-mccready"],"source":"https://www.allmusic.com/album/above-mw0000124762"},
   {"id":"afghan-whigs-up-in-it","title":"Up in It","year":1990,"band":"afghan-whigs","label":"sub-pop","producers":[],"source":"https://en.wikipedia.org/wiki/The_Afghan_Whigs_discography"},
   {"id":"afghan-whigs-gentlemen","title":"Gentlemen","year":1993,"band":"afghan-whigs","label":"elektra-records","producers":[],"source":"https://en.wikipedia.org/wiki/The_Afghan_Whigs_discography"},
   {"id":"afghan-whigs-1965","title":"1965","year":1998,"band":"afghan-whigs","label":"columbia-records","producers":[],"source":"https://en.wikipedia.org/wiki/The_Afghan_Whigs_discography"},
@@ -45,7 +45,7 @@
   {"id":"screaming-trees-sweet-oblivion","title":"Sweet Oblivion","year":1992,"band":"screaming-trees","label":"epic-records","producers":[],"source":"https://en.wikipedia.org/wiki/Screaming_Trees_discography"},
   {"id":"screaming-trees-dust","title":"Dust","year":1996,"band":"screaming-trees","label":"epic-records","producers":[],"source":"https://en.wikipedia.org/wiki/Screaming_Trees_discography"},
   {"id":"gutter-twins-saturnalia","title":"Saturnalia","year":2008,"band":"gutter-twins","label":"sub-pop","producers":[],"source":"https://en.wikipedia.org/wiki/Saturnalia_(The_Gutter_Twins_album)"},
-  {"id":"tad-gods-balls","title":"God's Balls","year":1989,"band":"tad","label":"sub-pop","producers":[],"source":"https://en.wikipedia.org/wiki/Tad_(band)"},
+  {"id":"tad-gods-balls","title":"God's Balls","year":1989,"band":"tad","label":"sub-pop","producers":["jack-endino"],"source":"https://www.allmusic.com/album/gods-balls-mw0001879823"},
   {"id":"tad-salt-lick","title":"Salt Lick","year":1990,"band":"tad","label":"sub-pop","producers":[],"source":"https://en.wikipedia.org/wiki/Tad_(band)"},
   {"id":"tad-8-way-santa","title":"8-Way Santa","year":1991,"band":"tad","label":"sub-pop","producers":[],"source":"https://en.wikipedia.org/wiki/Tad_(band)"},
   {"id":"tad-inhaler","title":"Inhaler","year":1993,"band":"tad","label":"giant-records","producers":[],"source":"https://en.wikipedia.org/wiki/Tad_(band)"},
@@ -99,8 +99,8 @@
   {"id":"filter-title-of-record","title":"Title of Record","year":1999,"band":"filter","label":"reprise-records","producers":["ben-grosse","geno-lenardo","rae-dileo","richard-patrick"],"source":"https://www.allmusic.com/album/mw0000248135"},
   {"id":"filter-the-amalgamut","title":"The Amalgamut","year":2002,"band":"filter","label":"reprise-records","producers":["ben-grosse","geno-lenardo","rae-dileo","richard-patrick"],"source":"https://www.allmusic.com/album/mw0000226010"},
   {"id":"filter-crazy-eyes","title":"Crazy Eyes","year":2016,"band":"filter","label":"wind-up-records","producers":["danny-lohner","oumi-kapila","richard-patrick"],"source":"https://www.allmusic.com/album/crazy-eyes-mw0002914691"},
-  {"id":"pond-pond","title":"Pond","year":1993,"band":"pond-portland","label":"sub-pop","producers":[],"source":"https://en.wikipedia.org/wiki/Pond_(American_band)"},
-  {"id":"pond-practice-of-joy","title":"The Practice of Joy Before Death","year":1995,"band":"pond-portland","label":"sub-pop","producers":[],"source":"https://en.wikipedia.org/wiki/Pond_(American_band)"},
+  {"id":"pond-pond","title":"Pond","year":1993,"band":"pond-portland","label":"sub-pop","producers":["jon-auer"],"source":"https://www.allmusic.com/album/pond-mw0000095659"},
+  {"id":"pond-practice-of-joy","title":"The Practice of Joy Before Death","year":1995,"band":"pond-portland","label":"sub-pop","producers":["adam-kasper","charlie-campbell","chris-brady","dave-treibwasser"],"source":"https://www.allmusic.com/album/the-practice-of-joy-before-death-mw0000122737"},
   {"id":"pond-rock-collection","title":"Rock Collection","year":1997,"band":"pond-portland","label":"work-group","producers":[],"source":"https://en.wikipedia.org/wiki/Pond_(American_band)"},
   {"id":"alc-friendships-often-fade-away","title":"Friendships Often Fade Away","year":2002,"band":"audio-learning-center","label":"vagrant-records","producers":["adam-kasper"],"source":"https://en.wikipedia.org/wiki/Friendships_Often_Fade_Away"},
   {"id":"alc-cope-park","title":"Cope Park","year":2004,"band":"audio-learning-center","label":"vagrant-records","producers":["joe-chiccarelli"],"source":"https://en.wikipedia.org/wiki/Cope_Park"},
@@ -144,6 +144,8 @@
   {"id":"skin-yard-skin-yard","title":"Skin Yard","year":1987,"band":"skin-yard","label":"cz-records","producers":[],"source":"https://en.wikipedia.org/wiki/Skin_Yard"},
   {"id":"skin-yard-hallowed-ground","title":"Hallowed Ground","year":1988,"band":"skin-yard","label":"toxic-shock-records","producers":[],"source":"https://en.wikipedia.org/wiki/Skin_Yard"},
   {"id":"skin-yard-fist-sized-chunks","title":"Fist Sized Chunks","year":1990,"band":"skin-yard","label":"cruz-records","producers":[],"source":"https://en.wikipedia.org/wiki/Skin_Yard"},
-  {"id":"skin-yard-1000-smiling-knuckles","title":"1000 Smiling Knuckles","year":1991,"band":"skin-yard","label":"cruz-records","producers":[],"source":"https://en.wikipedia.org/wiki/Skin_Yard"},
+  {"id":"skin-yard-1000-smiling-knuckles","title":"1000 Smiling Knuckles","year":1991,"band":"skin-yard","label":"cruz-records","producers":["jack-endino"],"source":"https://www.allmusic.com/album/1000-smiling-knuckles-mw0000676137"},
   {"id":"skin-yard-inside-the-eye","title":"Inside the Eye","year":1993,"band":"skin-yard","label":"cruz-records","producers":[],"source":"https://en.wikipedia.org/wiki/Skin_Yard"}
+,
+  {"id":"sprinkler-more-boy-less-friend","title":"More Boy, Less Friend","year":1992,"band":"sprinkler","label":"sub-pop","producers":["drew-canulette","doug-olson"],"source":"https://www.allmusic.com/album/more-boy-less-friend-mw0000617335"}
 ]
